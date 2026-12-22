@@ -5,6 +5,15 @@
 A macOS app that creates standalone shortcut apps for other apps, files and commands:
 its own Dock icon, name and Bundle ID, separate data, custom arguments and environment variables.
 
+<img src="docs/demo.gif" width="800" alt="Demo: pick Firefox, name the clone Firefox Work, make the icon blue, write WORK on the tag, create the clone">
+
+| | |
+|---|---|
+| <img src="docs/screen-tag.png" alt="Tag shapes: ear tag, circle, pentagon, rectangle, triangle, with corner, rounding, size and rotation sliders"> | <img src="docs/screen-palette.png" alt="Colour wheel with brightness and a hex code for the icon colour"> |
+| Tag with any text, shape and colours | Any icon colour from the palette |
+| <img src="docs/screen-clones.png" alt="List of clones in the dark theme"> | <img src="docs/screen-settings.png" alt="Settings: language, background check, automatic updates"> |
+| All clones in one list, light and dark theme | Languages and automatic updates |
+
 ## Install
 
 1. Download `Dolly-<version>.dmg` from [Releases](https://github.com/valik-svs/Dolly/releases/latest).
