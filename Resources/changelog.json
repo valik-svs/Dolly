@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.2",
+    "changes": [
+      {
+        "kind": "fixed",
+        "text": {
+          "ru": "После своего обновления Dolly открывается снова. Раньше она иногда просто закрывалась.",
+          "en": "Dolly opens again after updating itself. Before, it sometimes just quit.",
+          "zh-Hans": "Dolly 更新自身后会重新打开。之前有时只会退出。",
+          "ja": "Dolly 自体の更新後に、Dolly が再び開くようになりました。以前は終了したままになることがありました。",
+          "pt-BR": "O Dolly abre de novo depois de se atualizar. Antes, às vezes ele apenas fechava.",
+          "es": "Dolly se vuelve a abrir después de actualizarse. Antes, a veces solo se cerraba."
+        }
+      }
+    ]
+  },
+  {
     "version": "0.3.1",
     "changes": [
       {

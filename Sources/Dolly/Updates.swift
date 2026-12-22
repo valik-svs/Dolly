@@ -81,7 +81,11 @@ enum SelfUpdate {
         }
         let relaunch = Process()
         relaunch.executableURL = URL(fileURLWithPath: "/bin/sh")
-        relaunch.arguments = ["-c", "while kill -0 \(mine) 2>/dev/null; do sleep 0.2; done; exec /usr/bin/open \"$0\"", app.path]
+        // For a moment after the exit macOS still counts this copy as running, and opening the app fails with error -600.
+        relaunch.arguments = ["-c", """
+            while kill -0 \(mine) 2>/dev/null; do sleep 0.2; done
+            for pause in 0.5 1 2 4; do sleep $pause; /usr/bin/open -n "$0" && exit; done
+            """, app.path]
         try? relaunch.run()
         exit(0)
     }
