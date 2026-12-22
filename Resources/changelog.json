@@ -1,0 +1,116 @@
+[
+  {
+    "version": "0.3.1",
+    "changes": [
+      {
+        "kind": "fixed",
+        "text": {
+          "ru": "Dolly завершается, когда вы закрываете её окно.",
+          "en": "Dolly quits when you close its window.",
+          "zh-Hans": "关闭窗口后，Dolly 会退出。",
+          "ja": "ウインドウを閉じると Dolly が終了します。",
+          "pt-BR": "O Dolly é encerrado quando você fecha a janela.",
+          "es": "Dolly se cierra al cerrar su ventana."
+        }
+      }
+    ]
+  },
+  {
+    "version": "0.3.0",
+    "changes": [
+      {
+        "kind": "added",
+        "text": {
+          "ru": "Клоны полностью переходят на новую версию вслед за оригиналом: обновляются файлы и номер версии.",
+          "en": "Clones fully follow updates of the original app, including its files and version number.",
+          "zh-Hans": "克隆会完整跟随原应用更新，包括文件和版本号。",
+          "ja": "クローンが元のアプリのアップデートに完全に追従し、ファイルとバージョン番号も更新されます。",
+          "pt-BR": "Os clones acompanham por completo as atualizações do app original, incluindo arquivos e número da versão.",
+          "es": "Los clones siguen por completo las actualizaciones de la app original, incluidos los archivos y el número de versión."
+        }
+      },
+      {
+        "kind": "added",
+        "text": {
+          "ru": "Фоновая проверка: Dolly сообщает об устаревших клонах и может обновлять их сама.",
+          "en": "Background check: Dolly tells you about outdated clones and can update them by itself.",
+          "zh-Hans": "后台检查：Dolly 会提示过期的克隆，也可以自动更新它们。",
+          "ja": "バックグラウンド確認：古くなったクローンを知らせ、自動で更新することもできます。",
+          "pt-BR": "Verificação em segundo plano: o Dolly avisa sobre clones desatualizados e pode atualizá-los sozinho.",
+          "es": "Comprobación en segundo plano: Dolly avisa de los clones desactualizados y puede actualizarlos por su cuenta."
+        }
+      },
+      {
+        "kind": "added",
+        "text": {
+          "ru": "Проверка новых версий Dolly раз в день, установка в один клик и список изменений.",
+          "en": "Daily check for new versions of Dolly, one-click install and a list of changes.",
+          "zh-Hans": "每天检查 Dolly 新版本，一键安装，并显示更新内容。",
+          "ja": "Dolly の新バージョンを毎日確認し、ワンクリックでインストール。変更点も表示します。",
+          "pt-BR": "Verificação diária de novas versões do Dolly, instalação com um clique e lista de mudanças.",
+          "es": "Comprobación diaria de nuevas versiones de Dolly, instalación con un clic y lista de cambios."
+        }
+      },
+      {
+        "kind": "added",
+        "text": {
+          "ru": "Интерфейс на английском, китайском, японском, португальском и испанском.",
+          "en": "Interface in English, Chinese, Japanese, Portuguese and Spanish.",
+          "zh-Hans": "界面支持英语、中文、日语、葡萄牙语和西班牙语。",
+          "ja": "英語、中国語、日本語、ポルトガル語、スペイン語のインターフェイス。",
+          "pt-BR": "Interface em inglês, chinês, japonês, português e espanhol.",
+          "es": "Interfaz en inglés, chino, japonés, portugués y español."
+        }
+      },
+      {
+        "kind": "fixed",
+        "text": {
+          "ru": "Открытый клон перед обновлением закрывается и потом открывается снова, а не меняется на ходу.",
+          "en": "A running clone is closed before an update and opened again afterwards instead of being changed while it runs.",
+          "zh-Hans": "更新前会先关闭正在运行的克隆，完成后重新打开，而不是在运行时修改。",
+          "ja": "実行中のクローンは更新前に終了し、完了後に開き直します。実行中に書き換えることはなくなりました。",
+          "pt-BR": "Um clone aberto é fechado antes da atualização e aberto de novo depois, em vez de ser alterado em execução.",
+          "es": "Un clon abierto se cierra antes de actualizarse y se vuelve a abrir después, en lugar de cambiarse en marcha."
+        }
+      }
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "changes": [
+      {
+        "kind": "added",
+        "text": {
+          "ru": "Новый интерфейс: выбор приложения из списка и настройка на одном экране.",
+          "en": "New interface: pick an app from a list and set everything up on one screen.",
+          "zh-Hans": "全新界面：从列表中选择应用，在一个页面完成设置。",
+          "ja": "新しいインターフェイス：一覧からアプリを選び、1 つの画面で設定できます。",
+          "pt-BR": "Nova interface: escolha um app na lista e configure tudo em uma só tela.",
+          "es": "Nueva interfaz: elige una app de la lista y configúralo todo en una pantalla."
+        }
+      },
+      {
+        "kind": "added",
+        "text": {
+          "ru": "Цвет иконки и бирка с настройкой формы.",
+          "en": "Icon colour and a tag with an adjustable shape.",
+          "zh-Hans": "图标颜色，以及可调整形状的标签。",
+          "ja": "アイコンの色と、形を調整できるタグ。",
+          "pt-BR": "Cor do ícone e etiqueta com formato ajustável.",
+          "es": "Color del icono y etiqueta con forma ajustable."
+        }
+      },
+      {
+        "kind": "fixed",
+        "text": {
+          "ru": "При ошибке пересборки старый клон остаётся на месте.",
+          "en": "If a rebuild fails, the old clone stays in place.",
+          "zh-Hans": "重新构建失败时，旧克隆会保留。",
+          "ja": "再作成に失敗しても、以前のクローンはそのまま残ります。",
+          "pt-BR": "Se a reconstrução falhar, o clone antigo permanece no lugar.",
+          "es": "Si falla la reconstrucción, el clon anterior se conserva."
+        }
+      }
+    ]
+  }
+]
